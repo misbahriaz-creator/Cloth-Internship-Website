@@ -1,0 +1,104 @@
+.maindivabove
+{
+     display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 50px;
+}
+ .above1
+{
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+    gap: 20px;
+}
+.above1 h4{
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 140%;
+    font-family: 'Montserrat', sans-serif;
+}
+.iabove{
+    color: #9e9e9e;
+    font-weight: 400;
+    width: 36px;
+    height: 36px;
+    transition: transform 0.3s ease, color 0.3s ease; /* smooth animation */
+  cursor: pointer; /* show hand cursor on hover */
+
+}
+.iabove:hover {
+  transform: scale(1.2);  /* zoom in */
+  color: #928d8d;         /* optional: make it darker on hover */
+}
+.above1 h5{
+    color: #7c7b7b;
+    font-family: 'Montserrat', sans-serif;
+    vertical-align: baseline;
+    font: inherit;
+    font-size: 100%;
+    cursor: pointer;
+}
+
+
+/* ===================== */
+/* 🔹 Main Styles */
+/* ===================== */
+.maindivabove {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 50px;
+  flex-wrap: wrap; /* ✅ allow wrapping for smaller screens */
+}
+
+.above1 {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex: 1 1 220px; /* ✅ flexible width, min 220px */
+  max-width: 350px;
+}
+
+/* ===================== */
+/* 🔹 Tablet (≤800px) */
+/* ===================== */
+@media (max-width: 800px) {
+  .maindivabove {
+    justify-content: space-around; /* spread nicely */
+    gap: 25px;
+  }
+
+  .above1 {
+    flex: 1 1 45%; /* ✅ 2 per row */
+    max-width: 45%;
+  }
+}
+
+/* ===================== */
+/* 🔹 Mobile (≤500px) */
+/* ===================== */
+@media (max-width: 500px) {
+  .maindivabove {
+    flex-direction: column; /* stack vertically */
+    align-items: flex-start;
+    gap: 20px;
+    padding: 0 20px; /* some side padding */
+  }
+
+  .above1 {
+    flex: 1 1 100%; /* ✅ full width */
+    max-width: 100%;
+    justify-content: flex-start;
+  }
+
+  .above1 h4 {
+    font-size: 15px; /* slightly smaller */
+  }
+
+  .above1 h5 {
+    font-size: 14px;
+  }
+}

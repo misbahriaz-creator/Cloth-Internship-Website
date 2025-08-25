@@ -1,0 +1,35 @@
+.head
+{
+    background-color: var(--grey-color) !important;
+    width: 100%;
+    height: 5vh;
+    display: flex;
+  justify-content: center;  /* horizontal center */
+  align-items: center;      
+  cursor: pointer;
+}
+.head p{
+    margin: 0;
+    font-size: 13px;
+   
+}
+.head span
+{
+    color: var(--red-color);
+}
+
+
+@media (max-width: 800px) {
+  .head {
+    padding-inline: 20px;
+    height: auto;              /* allow more space */
+    padding: 10px;             /* add breathing room */
+    text-align: center;        /* ensure text centers */
+  }
+
+  .head p {
+    font-size: 12px;           /* make text a bit smaller */
+              /* better readability */
+  }
+
+}

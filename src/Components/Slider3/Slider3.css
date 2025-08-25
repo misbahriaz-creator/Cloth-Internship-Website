@@ -1,0 +1,166 @@
+.heading3
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 50px;
+}
+.heading3 img{
+    width: 40px;
+    height: 40px;
+}
+.heading3 h4
+{
+    font-size: 40px;
+    font-weight: 500;
+    font-family: "Montserrat";
+}
+.mySwiper3
+{
+    margin-top: 40px;
+}
+.mySwiper3 {
+  margin-top: 40px;
+  position: relative;
+}
+
+/* Style navigation buttons */
+.mySwiper3 .swiper-button-next,
+.mySwiper3 .swiper-button-prev {
+  color: black;              /* arrow color */
+  background-color: #f9f9f9; /* light white background */
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;        /* make it round */
+  font-size: 12px;           /* smaller icon size */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* reduce default arrow icon size */
+.mySwiper3 .swiper-button-next::after,
+.mySwiper3 .swiper-button-prev::after {
+  font-size: 16px;   /* smaller arrow */
+  font-weight: bold;
+}
+
+/* Hover effect */
+.mySwiper3 .swiper-button-next:hover,
+.mySwiper3 .swiper-button-prev:hover {
+  background-color: #e6e6e6;
+}
+
+.slide-row
+{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.slide-row img{
+    width: 511px;
+    height: 638px;
+}
+.box {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;  
+}
+
+.box img {
+  width: 511px;
+  height: 638px;
+  display: block;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+/* Dark overlay */
+.box::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;   
+}
+
+/* Instagram icon */
+.insta-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 30px;
+  color: #e9e5e5;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;   
+  z-index: 2;  
+}
+
+/* Hover Effects */
+.box:hover img {
+  transform: scale(1.05);
+}
+
+.box:hover::after {
+  opacity: 1;
+}
+
+.box:hover .insta-icon {
+  opacity: 1;
+}
+/* Remove wrapping behavior */
+.slide-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: nowrap;   /* 👈 prevent wrapping */
+}
+
+/* Default desktop */
+.slide-row img,
+.box img {
+  width: 511px;
+  height: 638px;
+}
+
+/* Tablet */
+@media (max-width: 1200px) {
+  .slide-row img,
+  .box img {
+    width: 300px;   /* shrink */
+    height: auto;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .slide-row img,
+  .box img {
+    width: 100%;         /* take available space */
+    max-width: 200px;    /* 👈 keep 3 visible side by side */
+    height: auto;
+  }
+
+  .slide-row {
+    gap: 10px;           /* tighter spacing */
+  }
+
+  .insta-icon {
+    font-size: 20px;
+  }
+
+  .heading3 h4 {
+    font-size: 26px;
+  }
+}

@@ -1,0 +1,122 @@
+.mySwiperfull {
+  position: relative;  /* needed for pagination */
+  padding-bottom: 40px; /* space for bullets */
+}
+
+.mySwiperfull .swiper-wrapper {
+  align-items: center; /* vertically center slides */
+}
+
+.mySwiperfull .swiper-slide {
+  display: flex;
+  flex-direction: column;  /* so caption stays below */
+  justify-content: center;
+  align-items: center;
+  height: 280px; /* fit circle + caption */
+}
+
+.imgdiv1,
+.imgdiv2,
+.imgdiv3,
+.imgdiv4,
+.imgdiv5,
+.imgdiv6,
+.imgdiv7,
+.imgdiv8,
+.imgdiv9,
+.imgdiv10 {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+  cursor: grab;
+  transition: transform 0.3s ease;
+  margin-bottom: 8px; /* spacing for caption */
+}
+
+.imgdiv1:hover,
+.imgdiv2:hover,
+.imgdiv3:hover,
+.imgdiv4:hover,
+.imgdiv5:hover,
+.imgdiv6:hover,
+.imgdiv7:hover,
+.imgdiv8:hover,
+.imgdiv9:hover,
+.imgdiv10:hover {
+  transform: scale(1.05);
+}
+
+.caption {
+  font-size: 16px;
+  text-align: center;
+  margin: 0; /* remove extra gap */
+}
+
+/* Swiper pagination */
+.mySwiperfull .swiper-pagination {
+  margin-top: 40px !important; /* bullets close to slider */
+  text-align: center;
+}
+
+.mySwiperfull .swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  background-color: #000;
+  opacity: 0.7;
+  margin: 0 4px !important; /* inline spacing only */
+  transition: all 0.3s ease;
+}
+
+.mySwiperfull .swiper-pagination-bullet-active {
+  background-color: #000;
+  transform: scale(1.2);
+}
+
+/* Individual images */
+.imgdiv1 { background-image: url(../Images/img1slider.webp); }
+.imgdiv2 { background-image: url(../Images/img2slider.jpg); }
+.imgdiv3 { background-image: url(../Images/img3slider.webp); }
+.imgdiv4 { background-image: url(../Images/img4slider.webp); }
+.imgdiv5 { background-image: url(../Images/img5slider.webp); }
+.imgdiv6 { background-image: url(../Images/img6slider.webp); }
+.imgdiv7 { background-image: url(../Images/img7slider.webp); }
+.imgdiv8 { background-image: url(../Images/img8slider.webp); }
+.imgdiv9 { background-image: url(../Images/img9slider.webp); }
+.imgdiv10 { background-image: url(../Images/img10slider.webp); }
+
+@media screen and (max-width:800px) {
+  .imgdiv1,
+.imgdiv2,
+.imgdiv3,
+.imgdiv4,
+.imgdiv5,
+.imgdiv6,
+.imgdiv7,
+.imgdiv8,
+.imgdiv9,
+.imgdiv10 {
+  width: 120px;
+  height: 120px;
+ 
+  
+}
+
+  .caption {
+  display: none;
+}
+.mySwiperfull .swiper-slide {
+  display: flex;
+  flex-direction: column;  /* so caption stays below */
+  justify-content: center;
+  align-items: center;
+  margin-top: 60px;
+  height: 150px; /* fit circle + caption */
+}
+
+
+}
+
+
+

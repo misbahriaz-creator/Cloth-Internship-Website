@@ -1,0 +1,166 @@
+.navbarup {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+}
+
+.lefticons {
+  display: flex;
+  gap: 15px;
+  font-size: 18px;
+}
+
+.righticons {
+  display: flex;
+  gap: 15px;
+  font-size: 24px;
+}
+
+.centerlogo img {
+  max-height: 50px;
+}
+
+.fb {
+  color: #1877f2; /* Facebook Blue */
+  cursor: pointer;
+}
+.insta {
+  color: #e1306c; /* Instagram Pink */
+  cursor: pointer;
+}
+.yt {
+  color: #ff0000; /* YouTube Red */
+  cursor: pointer;
+}
+
+
+
+
+/* Right icons hover effect */
+.righticons svg {
+  transition: transform 0.3s ease, color 0.3s ease; /* smooth zoom + color */
+  cursor: pointer;
+  color: black;
+}
+
+.righticons svg:hover {
+  transform: scale(1.2);   /* zoom in */
+  color: #b0b0b0;          /* light grey */
+}
+
+
+.centerlogo 
+{
+    cursor: pointer;
+}
+
+.linenavbar
+{
+    background-color: #d8d8d8;
+    /* color: #9e9e9e; */
+    width: 100%;
+    height: 1px;
+    border: none;
+}
+.menunav
+{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    transform: translateX(-50px);
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.menunav  li{
+    list-style: none;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: 450;
+    letter-spacing: 0.5px;
+
+}
+.menuicon {
+  display: none;
+}
+@media screen and (max-width:800px) {
+
+    .lefticons {
+  display: none;
+  gap: 15px;
+  font-size: 18px;
+}
+
+    .person
+    {
+        display: none;
+    }
+    .heart
+    {
+        display: none;
+    }
+    .menunav {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    padding: 20px 0;
+  }
+
+  .menubar {
+    max-height: 0;
+    overflow: hidden;
+  }
+
+  .menubar.open {
+    max-height: 300px; /* enough height to show menu */
+  }
+
+  .menuicon {
+    display: block;
+    font-size: 26px;
+    cursor: pointer;
+  }
+
+  /* Hide person & heart icons on small screens (already in your CSS) */
+  .person, .heart {
+    display: none;
+  }
+  .menuicon {
+    display: block;
+    font-size: 26px;
+    cursor: pointer;
+  }
+}
+
+
+/* Default Menu */
+.menubar {
+  transition: max-height 0.3s ease;
+}
+
+
+  
+
+
+/* Hide menu icon on desktop */
+.menuicon {
+  display: none;
+}
+
+
+/* Show menu icon only on small screens */
+@media screen and (max-width:800px) {
+  .menuicon {
+    display: block;
+    font-size: 26px;
+    cursor: pointer;
+  }
+}
+
+/* On desktop keep it hidden */
+@media screen and (min-width:801px) {
+  .menuicon {
+    display: none;
+  }
+}

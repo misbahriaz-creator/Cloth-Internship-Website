@@ -1,0 +1,151 @@
+.maindiv
+{
+    margin-top: 40px;
+}
+.maindiv h1{
+    text-align: center;
+font-size: 30px;
+/* border-bottom: 1px solid #d7d4d4 !important; */
+text-decoration: underline;
+text-underline-position: under;
+ text-decoration-color: rgb(211, 208, 208); /* 👈 underline color */
+text-decoration-thickness: 2px; }
+.flexdiv
+{
+    display: flex;
+    align-items: center;
+    margin-top: 40px;
+    flex-wrap: wrap;
+    gap: 2px;
+}
+.down
+{
+    display: flex;
+   
+    gap: 2px;
+}
+.up
+{
+    display: flex;
+    
+    gap: 2px;
+}
+.leftdiv .up img{
+    width: 784px;
+    height: 784px;
+}
+.rightdiv .down img{
+    width: 784px;
+    height: 784px;
+}
+.leftdiv .down img 
+{
+    width: 391px;
+    height: 391px;
+}
+.rightdiv .up img{
+    width: 391px;
+    height: 391px;
+
+}
+.leftdiv img,
+.rightdiv img {
+  transition: all 0.6s ease-in-out; /* smooth hover effect */
+}
+
+.leftdiv img:hover,
+.rightdiv img:hover {
+  box-shadow: inset 0 0 0 6px white; /* 👈 white inner border */
+  cursor: pointer;
+  border-radius: 8px; /* optional, if you want rounded corners */
+  outline: 6px solid white;   /* 👈 visible white border */
+  outline-offset: -6px;       /* 👈 pushes it inside */
+  cursor: pointer;
+  border-radius: 8px;
+}
+.category-item {
+  text-align: center;
+  cursor: pointer;
+}
+
+.category-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: all 0.5s ease;
+}
+
+.category-item h3 {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: 600;
+  color: black;
+  padding: 8px 12px;   /* some space around text */
+  display: inline-block;
+  text-align: center;
+  margin: 0 auto;
+  transition: all 0.4s ease;
+}
+
+/* Hover only h3 background */
+.category-item:hover h3 {
+  background-color: #c7ac67;
+  color: white;
+  border-radius: 0px;  /* optional rounded bg */
+}
+.category-item h3 {
+  margin-top: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: black;
+  padding: 12px;              /* padding for better look */
+  width: 100%;                /* 👈 full width */
+  display: block;             /* 👈 takes full width */
+  transition: all 0.4s ease;
+  background-color: transparent; /* default no bg */
+}
+
+/* Hover full width below image */
+.category-item:hover h3 {
+  background-color: #dcb95f; /* golden */
+  color: white;
+}
+
+
+@media screen and (max-width:800px){
+.leftdiv .up img{
+    width: 380px;
+    height: 380px;
+}  
+.rightdiv .down img{
+    width: 380px;
+    height: 380px;
+}
+.leftdiv .down img 
+{
+   width: 190px;
+    height: 190px;
+}
+.rightdiv .up img{
+   width: 190px;
+    height: 190px;
+
+}
+.category-item img {
+  /* width: 50%; */
+  height: auto;
+  display: block;
+  transition: all 0.5s ease;
+}
+.category-item h3 {
+  margin-top: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: black;
+  padding: 12px;              /* padding for better look */
+  /* width: 100%;                 */
+  /* display: block;             👈 takes full width */
+  transition: all 0.4s ease;
+  background-color: transparent; /* default no bg */
+}
+}
